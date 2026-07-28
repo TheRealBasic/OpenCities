@@ -1,0 +1,3 @@
+# Known limitations
+
+The release is a browser game rather than a packaged native executable. Multiplayer uses full snapshots and requires manual relay/IP entry. Roads are two-lane cardinal grid roads; richer road types and curves are not exposed. Water/power use citywide capacity rather than physical pipes and lines. Services contribute aggregated happiness rather than dispatch queues. Vehicles use the connected grid but currently render only as simulation representatives, not individual meshes. There is no audio, day/night cycle, loans, save thumbnails, true atomic filesystem save, or advanced overlay palette. Autosave slots rotate when Save is pressed rather than on a timer.
